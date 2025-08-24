@@ -1,0 +1,11 @@
+@defer (hydrate on interaction){
+  <button (click)="agregarAlCarrito()">Añadir al carrito</button>
+}
+
+@defer (hydrate on viewport){
+  <lista-de-productos></lista-de-productos>
+}
+
+@defer (hydrate on timer(2000)){
+  <publicidad></publicidad>
+}
